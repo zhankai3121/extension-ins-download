@@ -1,8 +1,7 @@
 # Downloader for Instagram
 
-Original MV3 reimplementation of an Instagram media saver. Built from scratch —
-no code copied from the reference extension in `../source` (that folder is only
-for studying the feature set).
+An original MV3 media downloader for Instagram, built from scratch.
+No third-party code is included.
 
 ## What it does
 - Captures media URLs from Instagram's own API/GraphQL responses and paginated
