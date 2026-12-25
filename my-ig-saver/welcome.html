@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Static text is the `en` copy, matching manifest default_locale. welcome.js
+     swaps every [data-i18n] node to the browser's locale on load. -->
+<title data-i18n="wTitle">Downloader for Instagram is installed</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  :root { --bg:#fafafa; --card:#fff; --text:#262626; --sub:#737373; --border:#dbdbdb;
+          --g1:#833AB4; --g2:#FD1D1D; --g3:#F77737; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0a0a0a; --card:#1c1c1e; --text:#f5f5f5; --sub:#a8a8a8; --border:#363636; }
+  }
+  body { font-family:-apple-system,'Segoe UI','Microsoft JhengHei',sans-serif;
+         background:var(--bg); color:var(--text); line-height:1.7; }
+  .hero { background:linear-gradient(135deg,var(--g1),var(--g2),var(--g3)); color:#fff;
+          text-align:center; padding:40px 24px; }
+  .hero h1 { font-size:26px; font-weight:700; }
+  .hero p { font-size:15px; opacity:.9; margin-top:6px; }
+  .wrap { max-width:560px; margin:0 auto; padding:32px 24px 56px; }
+  .title { font-size:17px; font-weight:700; margin:24px 0 14px; }
+  ol { padding-left:20px; }
+  ol li { margin-bottom:8px; font-size:15px; }
+  .feats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-top:6px; }
+  .feat { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px 14px; }
+  .feat b { font-size:14px; }
+  .feat span { display:block; font-size:12px; color:var(--sub); margin-top:2px; }
+  .note { font-size:13px; color:var(--sub); background:var(--card); border:1px solid var(--border);
+          border-radius:10px; padding:12px 14px; margin-top:8px; }
+  .cta { text-align:center; margin-top:28px; }
+  .cta a { display:inline-block; background:linear-gradient(135deg,var(--g1),var(--g2),var(--g3));
+           color:#fff; text-decoration:none; padding:11px 30px; border-radius:10px; font-weight:600; font-size:15px; }
+  .foot { text-align:center; padding:18px; font-size:12px; color:var(--sub); border-top:1px solid var(--border); }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <h1 data-i18n="wHeroH1">Downloader for Instagram is installed 🎉</h1>
+    <p data-i18n="wHeroP">Profiles, saved collections, Stories and single posts in one click — no scrolling, everything stays on your machine</p>
+  </div>
+
+  <div class="wrap">
+    <h2 class="title" data-i18n="wEntriesTitle">Four ways to download</h2>
+    <ol>
+      <li><b data-i18n="wEntry1T">Profile page</b><span data-i18n="wEntry1D">: the gradient "Download all" button in the header grabs every post from that account.</span></li>
+      <li><b data-i18n="wEntry2T">Saved collection page</b><span data-i18n="wEntry2D">: the "Download collection" button left of the "…" menu grabs the whole folder.</span></li>
+      <li><b data-i18n="wEntry3T">Stories</b><span data-i18n="wEntry3D">: "Download" and "Download all" sit in the story header, right of the account name.</span></li>
+      <li><b data-i18n="wEntry4T">Single post / Reels</b><span data-i18n="wEntry4D">: "Download" in the action bar, right of Share — in the modal or on the full page. Videos also get a GIF button.</span></li>
+    </ol>
+    <div class="note" data-i18n="wNoteFlow">
+      No manual scrolling — it pages through Instagram's API to collect everything. Files land in
+      Downloads/InstagramDownloader/, and progress shows in the top-right corner.
+    </div>
+
+    <h2 class="title" data-i18n="wFeatsTitle">Features</h2>
+    <div class="feats">
+      <div class="feat"><b data-i18n="wFeat1T">Whole profile</b><span data-i18n="wFeat1D">Every post, no scrolling</span></div>
+      <div class="feat"><b data-i18n="wFeat2T">Saved collections</b><span data-i18n="wFeat2D">A whole folder in one go</span></div>
+      <div class="feat"><b data-i18n="wFeat3T">Stories</b><span data-i18n="wFeat3D">All of them, or just one</span></div>
+      <div class="feat"><b data-i18n="wFeat4T">Single post / Reels</b><span data-i18n="wFeat4D">Modal and full page both work</span></div>
+      <div class="feat"><b data-i18n="wFeat5T">Carousel albums</b><span data-i18n="wFeat5D">Packed together, best quality</span></div>
+      <div class="feat"><b data-i18n="wFeat6T">Video to GIF</b><span data-i18n="wFeat6D">Encoded locally, size configurable</span></div>
+      <div class="feat"><b data-i18n="wFeat7T">No pointless ZIP</b><span data-i18n="wFeat7D">A single file saves as-is</span></div>
+      <div class="feat"><b data-i18n="wFeat8T">Smart packaging</b><span data-i18n="wFeat8D">ZIP for many, auto-split when huge</span></div>
+      <div class="feat"><b data-i18n="wFeat9T">Tidy filenames</b><span data-i18n="wFeat9D">account_date_time_code</span></div>
+      <div class="feat"><b data-i18n="wFeat10T">Pause / resume / stop</b><span data-i18n="wFeat10D">Stopping still saves what it got</span></div>
+      <div class="feat"><b data-i18n="wFeat11T">Dark mode</b><span data-i18n="wFeat11D">Follows your system theme</span></div>
+    </div>
+
+    <div class="note" data-i18n="wPrivacy">
+      🔒 Everything runs locally in your browser — no server, no tracking. You must be logged into
+      Instagram, and you can only download what you can already see (public accounts, or people you
+      follow). For personal use only; please respect creators' rights and Instagram's Terms of Service.
+    </div>
+
+    <div class="cta"><a href="https://www.instagram.com" target="_blank" data-i18n="wCta">Go to Instagram</a></div>
+  </div>
+
+  <div class="foot" data-i18n="wFoot">Free · No ads · No tracking · Runs locally</div>
+  <script src="welcome.js"></script>
+</body>
+</html>

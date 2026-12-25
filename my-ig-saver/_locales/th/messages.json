@@ -1,0 +1,169 @@
+{
+  "appName": {
+    "message": "Downloader for Instagram — ดาวน์โหลดวิดีโอ รูป และ GIF จาก IG",
+    "description": "Extension name shown in Chrome and as the Web Store item title."
+  },
+  "appDesc": {
+    "message": "บันทึกรูป วิดีโอ Reels และสตอรี่จาก Instagram เป็น ZIP หรือแปลงวิดีโอเป็น GIF ทำงานบนเครื่องคุณทั้งหมด",
+    "description": "Short description shown under the name in Chrome and the Web Store."
+  },
+
+  "wTitle": { "message": "ติดตั้ง Downloader for Instagram แล้ว" },
+  "wHeroH1": { "message": "ติดตั้ง Downloader for Instagram แล้ว 🎉" },
+  "wHeroP": { "message": "โปรไฟล์ คอลเลกชันที่บันทึกไว้ สตอรี่ และโพสต์เดี่ยว ในคลิกเดียว — ไม่ต้องเลื่อนหา ทุกอย่างอยู่บนเครื่องคุณ" },
+
+  "wEntriesTitle": { "message": "สี่วิธีในการดาวน์โหลด" },
+  "wEntry1T": { "message": "หน้าโปรไฟล์" },
+  "wEntry1D": { "message": ": ปุ่มไล่สี “ดาวน์โหลดทั้งหมด” บนส่วนหัว จะดึงทุกโพสต์ของบัญชีนั้น" },
+  "wEntry2T": { "message": "หน้าคอลเลกชันที่บันทึกไว้" },
+  "wEntry2D": { "message": ": ปุ่ม “ดาวน์โหลดคอลเลกชัน” ทางซ้ายของเมนู “⋯” จะดึงทั้งโฟลเดอร์" },
+  "wEntry3T": { "message": "สตอรี่" },
+  "wEntry3D": { "message": ": “ดาวน์โหลด” และ “ดาวน์โหลดทั้งหมด” อยู่บนส่วนหัวของสตอรี่ ทางขวาของชื่อบัญชี" },
+  "wEntry4T": { "message": "โพสต์เดี่ยว / Reels" },
+  "wEntry4D": { "message": ": “ดาวน์โหลด” บนแถบเครื่องมือ ทางขวาของปุ่มแชร์ — ใช้ได้ทั้งหน้าต่างซ้อนและหน้าเต็ม วิดีโอจะมีปุ่ม GIF เพิ่มด้วย" },
+  "wNoteFlow": { "message": "ไม่ต้องเลื่อนเอง — ส่วนขยายจะไล่หน้าผ่าน API ของ Instagram เพื่อเก็บให้ครบ ไฟล์จะถูกบันทึกไว้ที่ Downloads/InstagramDownloader/ และความคืบหน้าจะแสดงที่มุมขวาบน" },
+
+  "wFeatsTitle": { "message": "ความสามารถ" },
+  "wFeat1T": { "message": "ทั้งโปรไฟล์" },
+  "wFeat1D": { "message": "ทุกโพสต์ ไม่ต้องเลื่อน" },
+  "wFeat2T": { "message": "คอลเลกชันที่บันทึกไว้" },
+  "wFeat2D": { "message": "ทั้งโฟลเดอร์ในครั้งเดียว" },
+  "wFeat3T": { "message": "สตอรี่" },
+  "wFeat3D": { "message": "ทั้งหมด หรือเลือกอันเดียว" },
+  "wFeat4T": { "message": "โพสต์เดี่ยว / Reels" },
+  "wFeat4D": { "message": "ใช้ได้ทั้งหน้าต่างซ้อนและหน้าเต็ม" },
+  "wFeat5T": { "message": "อัลบั้มหลายรูป" },
+  "wFeat5D": { "message": "รวมให้ในครั้งเดียว คุณภาพสูงสุด" },
+  "wFeat6T": { "message": "วิดีโอเป็น GIF" },
+  "wFeat6D": { "message": "แปลงบนเครื่อง ปรับขนาดได้" },
+  "wFeat7T": { "message": "ไม่ ZIP โดยไม่จำเป็น" },
+  "wFeat7D": { "message": "ไฟล์เดียวบันทึกตามเดิม" },
+  "wFeat8T": { "message": "จัดแพ็กอย่างฉลาด" },
+  "wFeat8D": { "message": "หลายไฟล์เป็น ZIP มากเกินก็แบ่งอัตโนมัติ" },
+  "wFeat9T": { "message": "ชื่อไฟล์เป็นระเบียบ" },
+  "wFeat9D": { "message": "บัญชี_วันที่_เวลา_รหัส" },
+  "wFeat10T": { "message": "หยุดชั่วคราว / ทำต่อ / หยุด" },
+  "wFeat10D": { "message": "หยุดแล้วยังเก็บส่วนที่ได้มา" },
+  "wFeat11T": { "message": "โหมดมืด" },
+  "wFeat11D": { "message": "ตามธีมของระบบ" },
+
+  "wPrivacy": { "message": "🔒 ทุกอย่างทำงานบนเบราว์เซอร์ของคุณ — ไม่มีเซิร์ฟเวอร์ ไม่มีการติดตาม คุณต้องเข้าสู่ระบบ Instagram และดาวน์โหลดได้เฉพาะสิ่งที่คุณมองเห็นอยู่แล้ว (บัญชีสาธารณะ หรือคนที่คุณติดตาม) ใช้เพื่อการส่วนตัวเท่านั้น โปรดเคารพสิทธิ์ของผู้สร้างและข้อกำหนดในการให้บริการของ Instagram" },
+  "wCta": { "message": "ไปที่ Instagram" },
+  "wFoot": { "message": "ฟรี · ไม่มีโฆษณา · ไม่มีการติดตาม · ทำงานบนเครื่อง" },
+
+  "pTagline": { "message": "บันทึกสื่อจาก Instagram — ทำงานบนเครื่องคุณ" },
+  "pTasks": { "message": "งาน" },
+  "pClearAll": { "message": "ล้างทั้งหมด ✕" },
+  "pEmpty1": { "message": "ยังไม่มีการดาวน์โหลด" },
+  "pEmpty2": { "message": "เปิดหน้าโปรไฟล์ โพสต์ สตอรี่ หรือรายการที่บันทึกไว้บน Instagram แล้วกด “ดาวน์โหลด”" },
+  "pSettings": { "message": "การตั้งค่า" },
+  "pPackZip": { "message": "บีบอัดเป็น ZIP" },
+  "pZipSplit": { "message": "แบ่ง ZIP (จำนวนไฟล์)" },
+  "pNoSplit": { "message": "ไม่แบ่ง" },
+  "pConcurrency": { "message": "จำนวนที่ดาวน์โหลดพร้อมกัน" },
+  "pGifWidth": { "message": "ความกว้าง GIF" },
+  "pGifFps": { "message": "เฟรมเรตของ GIF" },
+  "pGifSeconds": { "message": "ความยาวสูงสุดของ GIF" },
+  "pFoot": { "message": "ฟรี · ไม่มีการติดตาม · ทำงานบนเครื่อง" },
+  "pPause": { "message": "หยุดชั่วคราว" },
+  "pResume": { "message": "ทำต่อ" },
+  "pStopSave": { "message": "หยุดและบันทึก" },
+  "pFailed": {
+    "message": "ล้มเหลว $count$ รายการ",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+
+  "cBtnDownload": { "message": "ดาวน์โหลด" },
+  "cBtnDownloadAll": { "message": "ดาวน์โหลดทั้งหมด" },
+  "cBtnSaved": { "message": "ดาวน์โหลดคอลเลกชัน" },
+  "cPackZip": { "message": "บีบอัด ZIP" },
+  "cTipPackZip": { "message": "เลือก: รวมเป็นไฟล์ ZIP / ไม่เลือก: ดาวน์โหลดทีละไฟล์" },
+  "cLoading": { "message": "กำลังโหลด…" },
+  "cSending": { "message": "กำลังส่ง…" },
+  "cStatusLoading": { "message": "กำลังโหลด" },
+  "cStatusPreparing": { "message": "กำลังเตรียม" },
+  "cInfoReadingList": { "message": "กำลังอ่านรายการโพสต์…" },
+  "cLoadingN": {
+    "message": "กำลังโหลด… $count$ โพสต์",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadedN": {
+    "message": "อ่านแล้ว $count$ โพสต์…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cInfoSendingN": {
+    "message": "กำลังส่ง $count$ โพสต์…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadFail": {
+    "message": "โหลดไม่สำเร็จ: $error$ (บัญชีอาจเป็นแบบส่วนตัว หรือคุณอาจต้องเข้าสู่ระบบใหม่)",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cNoPosts": { "message": "ไม่พบโพสต์ (บัญชีอาจเป็นแบบส่วนตัว หรือยังไม่มีโพสต์)" },
+  "cStartedUser": {
+    "message": "เริ่มแล้ว: @$user$ ($count$ โพสต์) ความคืบหน้าแสดงที่มุมขวาบน",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cFail": {
+    "message": "ล้มเหลว: $error$",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cRateLimited": { "message": "Instagram กำลังจำกัดคำขอของเซสชันนี้ชั่วคราว โปรดรอสักครู่แล้วลองใหม่" },
+  "cBgFail": { "message": "เริ่มงานเบื้องหลังไม่สำเร็จ" },
+  "cUnknownPost": { "message": "ระบุโพสต์นี้ไม่ได้" },
+  "cNoVideo": { "message": "โพสต์นี้ไม่มีวิดีโอ" },
+  "cGifStarted": { "message": "เริ่มแปลง GIF แล้ว — ดูความคืบหน้าที่ไอคอนส่วนขยาย" },
+  "cNoVideoSrc": { "message": "ไม่พบแหล่งวิดีโอ ลองเปิดหน้าโพสต์แล้วลองใหม่" },
+  "cTipGif": { "message": "แปลงเป็น GIF แล้วดาวน์โหลด" },
+  "cTipDlPost": { "message": "ดาวน์โหลดโพสต์นี้" },
+  "cTipThisSlide": { "message": "ดาวน์โหลดรูปที่แสดงอยู่" },
+  "cTipWholeAlbum": { "message": "ดาวน์โหลดทั้งอัลบั้ม" },
+  "cTipThisMedia": { "message": "ดาวน์โหลดสื่อนี้" },
+  "cTipCarousel": { "message": "ดาวน์โหลดทั้งชุด" },
+  "cTipThisReel": { "message": "ดาวน์โหลด Reel นี้" },
+  "cTipThisStory": { "message": "ดาวน์โหลดสตอรี่นี้" },
+  "cTipAllStories": { "message": "ดาวน์โหลดสตอรี่ทั้งหมด" },
+  "cCantFindPost": { "message": "ไม่พบโพสต์นี้" },
+  "cCantFindCarousel": { "message": "ไม่พบแหล่งของชุดรูปภาพ" },
+  "cStarted": { "message": "เริ่มดาวน์โหลดแล้ว ความคืบหน้าแสดงที่มุมขวาบน" },
+  "cStartedPlain": { "message": "เริ่มดาวน์โหลดแล้ว" },
+  "cStartedPost": { "message": "เริ่มดาวน์โหลดโพสต์นี้แล้ว" },
+  "cStartedSlide": { "message": "เริ่มดาวน์โหลดรูปนี้แล้ว" },
+  "cVideoSlideFallback": { "message": "รูปนั้นเป็นวิดีโอ — ดาวน์โหลดทั้งอัลบั้มแทน" },
+  "cNoMediaSrc": { "message": "ไม่พบแหล่งของสื่อนี้ (อาจเป็นสตรีม)" },
+  "cSavedIdFail": { "message": "ระบุ ID คอลเลกชันไม่ได้ — เปิดโฟลเดอร์จากรายการที่บันทึกไว้แล้วลองใหม่" },
+  "cSavedTitle": {
+    "message": "บันทึกไว้ / $name$",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "cSavedLoadFail": {
+    "message": "โหลดคอลเลกชันไม่สำเร็จ: $error$ (คุณอาจต้องเข้าสู่ระบบใหม่)",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cSavedEmpty": { "message": "คอลเลกชันนี้ไม่มีอะไรให้ดาวน์โหลด" },
+  "cSavedStarted": {
+    "message": "เริ่มแล้ว: คอลเลกชัน “$name$” ($count$ โพสต์) ความคืบหน้าแสดงที่มุมขวาบน",
+    "placeholders": { "name": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cNoUserId": { "message": "ระบุ user id ไม่ได้" },
+  "cStoryUnknown": { "message": "ระบุสตอรี่นี้ไม่ได้" },
+  "cStoryStarted": { "message": "เริ่มดาวน์โหลดสตอรี่นี้แล้ว" },
+  "cNoStories": { "message": "ไม่มีสตอรี่ให้ดาวน์โหลด" },
+  "cStoriesStarted": {
+    "message": "เริ่มแล้ว: สตอรี่ของ @$user$ ($count$ รายการ)",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cStatusRunning": { "message": "กำลังดาวน์โหลด" },
+  "cStatusPaused": { "message": "หยุดชั่วคราว" },
+  "cStatusStopping": { "message": "กำลังหยุด" },
+  "cStatusDone": { "message": "เสร็จแล้ว" },
+  "cStatusStopped": { "message": "หยุดแล้ว" },
+  "cInfoFiles": {
+    "message": "$done$/$total$ ไฟล์ · $posts$ โพสต์",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" }, "posts": { "content": "$3" } }
+  },
+  "cInfoFrames": {
+    "message": "$done$/$total$ เฟรม · GIF",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" } }
+  }
+}

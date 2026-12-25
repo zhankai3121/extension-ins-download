@@ -1,0 +1,169 @@
+{
+  "appName": {
+    "message": "Downloader for Instagram — Tải video, ảnh & GIF từ IG",
+    "description": "Extension name shown in Chrome and as the Web Store item title."
+  },
+  "appDesc": {
+    "message": "Lưu ảnh, video, Reels và Tin từ Instagram thành ZIP, hoặc chuyển video thành GIF. Chạy hoàn toàn trên máy bạn.",
+    "description": "Short description shown under the name in Chrome and the Web Store."
+  },
+
+  "wTitle": { "message": "Đã cài đặt Downloader for Instagram" },
+  "wHeroH1": { "message": "Đã cài đặt Downloader for Instagram 🎉" },
+  "wHeroP": { "message": "Trang cá nhân, bộ sưu tập đã lưu, Tin và bài viết lẻ chỉ với một cú nhấp — không cần cuộn, mọi thứ ở lại trên máy bạn" },
+
+  "wEntriesTitle": { "message": "Bốn cách tải xuống" },
+  "wEntry1T": { "message": "Trang cá nhân" },
+  "wEntry1D": { "message": ": nút gradient “Tải tất cả” trên đầu trang lấy mọi bài viết của tài khoản đó." },
+  "wEntry2T": { "message": "Trang bộ sưu tập đã lưu" },
+  "wEntry2D": { "message": ": nút “Tải bộ sưu tập” bên trái menu “⋯” lấy trọn thư mục." },
+  "wEntry3T": { "message": "Tin (Stories)" },
+  "wEntry3D": { "message": ": “Tải xuống” và “Tải tất cả” nằm ở đầu Tin, bên phải tên tài khoản." },
+  "wEntry4T": { "message": "Bài viết lẻ / Reels" },
+  "wEntry4D": { "message": ": “Tải xuống” trên thanh thao tác, bên phải nút chia sẻ — trong cửa sổ bật lên hoặc trang đầy đủ. Video còn có thêm nút GIF." },
+  "wNoteFlow": { "message": "Không cần cuộn thủ công — tiện ích lật trang qua API của Instagram để thu thập tất cả. Tệp được lưu vào Downloads/InstagramDownloader/, tiến trình hiện ở góc trên bên phải." },
+
+  "wFeatsTitle": { "message": "Tính năng" },
+  "wFeat1T": { "message": "Trọn trang cá nhân" },
+  "wFeat1D": { "message": "Mọi bài viết, không cần cuộn" },
+  "wFeat2T": { "message": "Bộ sưu tập đã lưu" },
+  "wFeat2D": { "message": "Trọn thư mục trong một lần" },
+  "wFeat3T": { "message": "Tin (Stories)" },
+  "wFeat3D": { "message": "Tất cả, hoặc chỉ một" },
+  "wFeat4T": { "message": "Bài viết lẻ / Reels" },
+  "wFeat4D": { "message": "Cửa sổ bật lên và trang đầy đủ đều được" },
+  "wFeat5T": { "message": "Bài nhiều ảnh" },
+  "wFeat5D": { "message": "Gói chung, chất lượng cao nhất" },
+  "wFeat6T": { "message": "Video thành GIF" },
+  "wFeat6D": { "message": "Mã hoá trên máy, chỉnh được kích thước" },
+  "wFeat7T": { "message": "Không ZIP vô ích" },
+  "wFeat7D": { "message": "Một tệp thì lưu nguyên trạng" },
+  "wFeat8T": { "message": "Đóng gói thông minh" },
+  "wFeat8D": { "message": "Nhiều tệp thành ZIP, quá lớn thì tự chia" },
+  "wFeat9T": { "message": "Tên tệp gọn gàng" },
+  "wFeat9D": { "message": "tài khoản_ngày_giờ_mã" },
+  "wFeat10T": { "message": "Tạm dừng / Tiếp tục / Dừng" },
+  "wFeat10D": { "message": "Dừng vẫn giữ phần đã tải" },
+  "wFeat11T": { "message": "Chế độ tối" },
+  "wFeat11D": { "message": "Theo giao diện hệ thống" },
+
+  "wPrivacy": { "message": "🔒 Mọi thứ chạy cục bộ trong trình duyệt của bạn — không máy chủ, không theo dõi. Bạn phải đăng nhập Instagram, và chỉ tải được những gì bạn đã xem được (tài khoản công khai, hoặc người bạn đang theo dõi). Chỉ dùng cho mục đích cá nhân; vui lòng tôn trọng quyền của nhà sáng tạo và Điều khoản dịch vụ của Instagram." },
+  "wCta": { "message": "Mở Instagram" },
+  "wFoot": { "message": "Miễn phí · Không quảng cáo · Không theo dõi · Chạy trên máy bạn" },
+
+  "pTagline": { "message": "Lưu nội dung Instagram — hoàn toàn trên máy bạn" },
+  "pTasks": { "message": "Tác vụ" },
+  "pClearAll": { "message": "Xoá tất cả ✕" },
+  "pEmpty1": { "message": "Chưa có lượt tải nào." },
+  "pEmpty2": { "message": "Mở trang cá nhân, bài viết, Tin hoặc bộ sưu tập đã lưu trên Instagram rồi nhấn “Tải xuống”." },
+  "pSettings": { "message": "Cài đặt" },
+  "pPackZip": { "message": "Nén thành ZIP" },
+  "pZipSplit": { "message": "Chia ZIP (số tệp)" },
+  "pNoSplit": { "message": "Không chia" },
+  "pConcurrency": { "message": "Số tải song song" },
+  "pGifWidth": { "message": "Chiều rộng GIF" },
+  "pGifFps": { "message": "Tốc độ khung hình GIF" },
+  "pGifSeconds": { "message": "Độ dài tối đa của GIF" },
+  "pFoot": { "message": "Miễn phí · Không theo dõi · Chạy trên máy bạn" },
+  "pPause": { "message": "Tạm dừng" },
+  "pResume": { "message": "Tiếp tục" },
+  "pStopSave": { "message": "Dừng và lưu" },
+  "pFailed": {
+    "message": "$count$ lỗi",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+
+  "cBtnDownload": { "message": "Tải xuống" },
+  "cBtnDownloadAll": { "message": "Tải tất cả" },
+  "cBtnSaved": { "message": "Tải bộ sưu tập" },
+  "cPackZip": { "message": "Nén ZIP" },
+  "cTipPackZip": { "message": "Chọn: nén thành tệp ZIP / Bỏ chọn: tải từng tệp riêng lẻ" },
+  "cLoading": { "message": "Đang tải…" },
+  "cSending": { "message": "Đang gửi…" },
+  "cStatusLoading": { "message": "Đang tải" },
+  "cStatusPreparing": { "message": "Đang chuẩn bị" },
+  "cInfoReadingList": { "message": "Đang đọc danh sách bài viết…" },
+  "cLoadingN": {
+    "message": "Đang tải… $count$ bài",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadedN": {
+    "message": "Đã đọc $count$ bài…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cInfoSendingN": {
+    "message": "Đang gửi $count$ bài…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadFail": {
+    "message": "Không tải được: $error$ (tài khoản có thể ở chế độ riêng tư, hoặc bạn cần đăng nhập lại)",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cNoPosts": { "message": "Không tìm thấy bài viết nào (tài khoản có thể ở chế độ riêng tư, hoặc chưa có bài)" },
+  "cStartedUser": {
+    "message": "Đã bắt đầu: @$user$ ($count$ bài). Tiến trình hiện ở góc trên bên phải.",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cFail": {
+    "message": "Thất bại: $error$",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cRateLimited": { "message": "Instagram đang tạm giới hạn yêu cầu của phiên này. Hãy đợi vài phút rồi thử lại." },
+  "cBgFail": { "message": "không khởi động được tác vụ nền" },
+  "cUnknownPost": { "message": "không nhận ra bài viết này" },
+  "cNoVideo": { "message": "bài viết này không có video" },
+  "cGifStarted": { "message": "Đã bắt đầu tạo GIF — tiến trình hiện trên biểu tượng tiện ích" },
+  "cNoVideoSrc": { "message": "không tìm thấy nguồn video; hãy mở trang bài viết rồi thử lại" },
+  "cTipGif": { "message": "Chuyển thành GIF và tải xuống" },
+  "cTipDlPost": { "message": "Tải bài viết này" },
+  "cTipThisSlide": { "message": "Tải ảnh đang xem" },
+  "cTipWholeAlbum": { "message": "Tải trọn album" },
+  "cTipThisMedia": { "message": "Tải nội dung này" },
+  "cTipCarousel": { "message": "Tải trọn bài nhiều ảnh" },
+  "cTipThisReel": { "message": "Tải Reel này" },
+  "cTipThisStory": { "message": "Tải Tin này" },
+  "cTipAllStories": { "message": "Tải tất cả Tin" },
+  "cCantFindPost": { "message": "không tìm thấy bài viết này" },
+  "cCantFindCarousel": { "message": "không tìm thấy nguồn của bài nhiều ảnh" },
+  "cStarted": { "message": "Đã bắt đầu tải. Tiến trình hiện ở góc trên bên phải." },
+  "cStartedPlain": { "message": "Đã bắt đầu tải" },
+  "cStartedPost": { "message": "Đã bắt đầu tải bài viết này" },
+  "cStartedSlide": { "message": "Đã bắt đầu tải ảnh này" },
+  "cVideoSlideFallback": { "message": "Ảnh đó là video — tải trọn album thay thế" },
+  "cNoMediaSrc": { "message": "không tìm thấy nguồn của nội dung này (có thể là luồng phát)" },
+  "cSavedIdFail": { "message": "không xác định được ID bộ sưu tập — hãy mở một thư mục từ danh sách Đã lưu rồi thử lại" },
+  "cSavedTitle": {
+    "message": "Đã lưu / $name$",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "cSavedLoadFail": {
+    "message": "Không tải được bộ sưu tập: $error$ (có thể bạn cần đăng nhập lại)",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cSavedEmpty": { "message": "Bộ sưu tập này không có gì để tải" },
+  "cSavedStarted": {
+    "message": "Đã bắt đầu: bộ sưu tập “$name$” ($count$ bài). Tiến trình hiện ở góc trên bên phải.",
+    "placeholders": { "name": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cNoUserId": { "message": "không xác định được user id" },
+  "cStoryUnknown": { "message": "không nhận ra Tin này" },
+  "cStoryStarted": { "message": "Đã bắt đầu tải Tin này" },
+  "cNoStories": { "message": "Không có Tin nào để tải" },
+  "cStoriesStarted": {
+    "message": "Đã bắt đầu: Tin của @$user$ ($count$ mục)",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cStatusRunning": { "message": "Đang tải" },
+  "cStatusPaused": { "message": "Đã tạm dừng" },
+  "cStatusStopping": { "message": "Đang dừng" },
+  "cStatusDone": { "message": "Xong" },
+  "cStatusStopped": { "message": "Đã dừng" },
+  "cInfoFiles": {
+    "message": "$done$/$total$ tệp · $posts$ bài",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" }, "posts": { "content": "$3" } }
+  },
+  "cInfoFrames": {
+    "message": "$done$/$total$ khung hình · GIF",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" } }
+  }
+}

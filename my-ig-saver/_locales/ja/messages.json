@@ -1,0 +1,169 @@
+{
+  "appName": {
+    "message": "Downloader for Instagram — IG 動画・画像・GIF 保存",
+    "description": "Extension name shown in Chrome and as the Web Store item title."
+  },
+  "appDesc": {
+    "message": "Instagram の写真・動画・リール・ストーリーズを ZIP で保存、動画は GIF に変換。すべて端末内で処理します。",
+    "description": "Short description shown under the name in Chrome and the Web Store."
+  },
+
+  "wTitle": { "message": "Downloader for Instagram のインストールが完了しました" },
+  "wHeroH1": { "message": "Downloader for Instagram のインストールが完了しました 🎉" },
+  "wHeroP": { "message": "プロフィール・保存済みコレクション・ストーリーズ・単一投稿をワンクリックで。スクロール不要、すべて端末内で完結します" },
+
+  "wEntriesTitle": { "message": "4 つのダウンロード方法" },
+  "wEntry1T": { "message": "プロフィールページ" },
+  "wEntry1D": { "message": "：ヘッダーのグラデーション「すべてダウンロード」ボタンで、そのアカウントの全投稿を取得します。" },
+  "wEntry2T": { "message": "保存済みコレクション" },
+  "wEntry2D": { "message": "：「⋯」メニュー左の「コレクションをダウンロード」ボタンで、フォルダ全体を取得します。" },
+  "wEntry3T": { "message": "ストーリーズ" },
+  "wEntry3D": { "message": "：ストーリーズのヘッダー、アカウント名の右に「ダウンロード」と「すべてダウンロード」があります。" },
+  "wEntry4T": { "message": "単一投稿／リール" },
+  "wEntry4D": { "message": "：アクションバーのシェアボタン右の「ダウンロード」。モーダルでも全画面ページでも動作します。動画には GIF ボタンも表示されます。" },
+  "wNoteFlow": { "message": "手動スクロールは不要 — Instagram の API をページ送りしてすべて収集します。ファイルは ダウンロード/InstagramDownloader/ に保存され、進捗は画面右上に表示されます。" },
+
+  "wFeatsTitle": { "message": "機能" },
+  "wFeat1T": { "message": "プロフィール一括" },
+  "wFeat1D": { "message": "全投稿をスクロール不要で" },
+  "wFeat2T": { "message": "保存済みコレクション" },
+  "wFeat2D": { "message": "フォルダ全体を一度に" },
+  "wFeat3T": { "message": "ストーリーズ" },
+  "wFeat3D": { "message": "すべて、または 1 件だけ" },
+  "wFeat4T": { "message": "単一投稿／リール" },
+  "wFeat4D": { "message": "モーダルも全画面も対応" },
+  "wFeat5T": { "message": "カルーセル投稿" },
+  "wFeat5D": { "message": "まとめて最高画質で取得" },
+  "wFeat6T": { "message": "動画を GIF に" },
+  "wFeat6D": { "message": "端末内で変換、サイズ調整可" },
+  "wFeat7T": { "message": "無駄な ZIP なし" },
+  "wFeat7D": { "message": "1 件ならそのまま保存" },
+  "wFeat8T": { "message": "スマートな梱包" },
+  "wFeat8D": { "message": "複数は ZIP、大量なら自動分割" },
+  "wFeat9T": { "message": "整理されたファイル名" },
+  "wFeat9D": { "message": "アカウント_日付_時刻_コード" },
+  "wFeat10T": { "message": "一時停止／再開／停止" },
+  "wFeat10D": { "message": "停止しても取得済みは保存" },
+  "wFeat11T": { "message": "ダークモード" },
+  "wFeat11D": { "message": "システムのテーマに追従" },
+
+  "wPrivacy": { "message": "🔒 すべてブラウザ内で動作します — サーバーも追跡もありません。Instagram にログインしている必要があり、すでに閲覧できるもの（公開アカウント、またはフォロー中のアカウント）のみダウンロードできます。個人利用のみ。クリエイターの権利と Instagram の利用規約を尊重してください。" },
+  "wCta": { "message": "Instagram を開く" },
+  "wFoot": { "message": "無料 · 広告なし · 追跡なし · 端末内で動作" },
+
+  "pTagline": { "message": "Instagram のメディアを保存 — すべて端末内" },
+  "pTasks": { "message": "タスク" },
+  "pClearAll": { "message": "すべて消去 ✕" },
+  "pEmpty1": { "message": "まだダウンロードはありません。" },
+  "pEmpty2": { "message": "Instagram のプロフィール、投稿、ストーリーズ、または保存済みページを開いて「ダウンロード」を押してください。" },
+  "pSettings": { "message": "設定" },
+  "pPackZip": { "message": "ZIP にまとめる" },
+  "pZipSplit": { "message": "ZIP 分割（ファイル数）" },
+  "pNoSplit": { "message": "分割しない" },
+  "pConcurrency": { "message": "同時ダウンロード数" },
+  "pGifWidth": { "message": "GIF の幅" },
+  "pGifFps": { "message": "GIF のフレームレート" },
+  "pGifSeconds": { "message": "GIF の最大長さ" },
+  "pFoot": { "message": "無料 · 追跡なし · 端末内で動作" },
+  "pPause": { "message": "一時停止" },
+  "pResume": { "message": "再開" },
+  "pStopSave": { "message": "停止して保存" },
+  "pFailed": {
+    "message": "$count$ 件失敗",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+
+  "cBtnDownload": { "message": "ダウンロード" },
+  "cBtnDownloadAll": { "message": "すべてダウンロード" },
+  "cBtnSaved": { "message": "コレクションをダウンロード" },
+  "cPackZip": { "message": "ZIP 圧縮" },
+  "cTipPackZip": { "message": "オン：ZIP にまとめて保存／オフ：1 ファイルずつ保存" },
+  "cLoading": { "message": "読み込み中…" },
+  "cSending": { "message": "送信中…" },
+  "cStatusLoading": { "message": "読み込み中" },
+  "cStatusPreparing": { "message": "準備中" },
+  "cInfoReadingList": { "message": "投稿リストを読み込み中…" },
+  "cLoadingN": {
+    "message": "読み込み中… $count$ 件",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadedN": {
+    "message": "$count$ 件を読み込み…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cInfoSendingN": {
+    "message": "$count$ 件を送信中…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadFail": {
+    "message": "読み込めませんでした：$error$（非公開アカウント、または再ログインが必要な可能性があります）",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cNoPosts": { "message": "投稿が見つかりません（非公開アカウント、または投稿がない可能性があります）" },
+  "cStartedUser": {
+    "message": "開始しました：@$user$（$count$ 件）。進捗は右上に表示されます",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cFail": {
+    "message": "失敗：$error$",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cRateLimited": { "message": "Instagram がこのセッションのリクエストを一時的に制限しています。数分待ってから再試行してください" },
+  "cBgFail": { "message": "バックグラウンド処理を開始できませんでした" },
+  "cUnknownPost": { "message": "この投稿を特定できません" },
+  "cNoVideo": { "message": "この投稿に動画はありません" },
+  "cGifStarted": { "message": "GIF 変換を開始しました — 進捗は拡張機能アイコンで確認できます" },
+  "cNoVideoSrc": { "message": "動画のソースが見つかりません。投稿ページを開いて再試行してください" },
+  "cTipGif": { "message": "GIF に変換してダウンロード" },
+  "cTipDlPost": { "message": "この投稿をダウンロード" },
+  "cTipThisSlide": { "message": "現在のスライドをダウンロード" },
+  "cTipWholeAlbum": { "message": "アルバム全体をダウンロード" },
+  "cTipThisMedia": { "message": "このメディアをダウンロード" },
+  "cTipCarousel": { "message": "カルーセル全体をダウンロード" },
+  "cTipThisReel": { "message": "このリールをダウンロード" },
+  "cTipThisStory": { "message": "このストーリーをダウンロード" },
+  "cTipAllStories": { "message": "すべてのストーリーズをダウンロード" },
+  "cCantFindPost": { "message": "この投稿が見つかりません" },
+  "cCantFindCarousel": { "message": "カルーセルのソースが見つかりません" },
+  "cStarted": { "message": "ダウンロードを開始しました。進捗は右上に表示されます" },
+  "cStartedPlain": { "message": "ダウンロードを開始しました" },
+  "cStartedPost": { "message": "この投稿のダウンロードを開始しました" },
+  "cStartedSlide": { "message": "このスライドのダウンロードを開始しました" },
+  "cVideoSlideFallback": { "message": "このスライドは動画のため、アルバム全体をダウンロードします" },
+  "cNoMediaSrc": { "message": "このメディアのソースが見つかりません（ストリーミングの可能性があります）" },
+  "cSavedIdFail": { "message": "コレクション ID を特定できません。保存済みリストからフォルダを開いて再試行してください" },
+  "cSavedTitle": {
+    "message": "保存済み / $name$",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "cSavedLoadFail": {
+    "message": "コレクションを読み込めませんでした：$error$（再ログインが必要な可能性があります）",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cSavedEmpty": { "message": "このコレクションにダウンロードできるものはありません" },
+  "cSavedStarted": {
+    "message": "開始しました：コレクション「$name$」（$count$ 件）。進捗は右上に表示されます",
+    "placeholders": { "name": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cNoUserId": { "message": "ユーザー ID を解決できません" },
+  "cStoryUnknown": { "message": "このストーリーを特定できません" },
+  "cStoryStarted": { "message": "このストーリーのダウンロードを開始しました" },
+  "cNoStories": { "message": "ダウンロードできるストーリーズがありません" },
+  "cStoriesStarted": {
+    "message": "開始しました：@$user$ のストーリーズ（$count$ 件）",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cStatusRunning": { "message": "ダウンロード中" },
+  "cStatusPaused": { "message": "一時停止中" },
+  "cStatusStopping": { "message": "停止中" },
+  "cStatusDone": { "message": "完了" },
+  "cStatusStopped": { "message": "停止しました" },
+  "cInfoFiles": {
+    "message": "$done$/$total$ ファイル · $posts$ 件",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" }, "posts": { "content": "$3" } }
+  },
+  "cInfoFrames": {
+    "message": "$done$/$total$ フレーム · GIF",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" } }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "appName": {
+    "message": "Downloader for Instagram — IG 동영상·사진·GIF 저장",
+    "description": "Extension name shown in Chrome and as the Web Store item title."
+  },
+  "appDesc": {
+    "message": "Instagram 사진, 동영상, 릴스, 스토리를 ZIP으로 저장하거나 동영상을 GIF로 변환합니다. 모두 내 기기에서 처리됩니다.",
+    "description": "Short description shown under the name in Chrome and the Web Store."
+  },
+
+  "wTitle": { "message": "Downloader for Instagram 설치 완료" },
+  "wHeroH1": { "message": "Downloader for Instagram 설치 완료 🎉" },
+  "wHeroP": { "message": "프로필, 저장된 컬렉션, 스토리, 개별 게시물을 클릭 한 번으로 — 스크롤 없이, 모두 내 기기에서" },
+
+  "wEntriesTitle": { "message": "네 가지 다운로드 방법" },
+  "wEntry1T": { "message": "프로필 페이지" },
+  "wEntry1D": { "message": ": 헤더의 그라데이션 ‘전체 다운로드’ 버튼이 해당 계정의 모든 게시물을 가져옵니다." },
+  "wEntry2T": { "message": "저장된 컬렉션 페이지" },
+  "wEntry2D": { "message": ": ‘⋯’ 메뉴 왼쪽의 ‘컬렉션 다운로드’ 버튼이 폴더 전체를 가져옵니다." },
+  "wEntry3T": { "message": "스토리" },
+  "wEntry3D": { "message": ": 스토리 헤더의 계정 이름 오른쪽에 ‘다운로드’와 ‘전체 다운로드’가 있습니다." },
+  "wEntry4T": { "message": "개별 게시물 / 릴스" },
+  "wEntry4D": { "message": ": 작업 표시줄 공유 버튼 오른쪽의 ‘다운로드’ — 모달과 전체 페이지 모두 동작합니다. 동영상에는 GIF 버튼도 표시됩니다." },
+  "wNoteFlow": { "message": "수동 스크롤이 필요 없습니다 — Instagram API를 페이지 단위로 넘기며 모두 수집합니다. 파일은 다운로드/InstagramDownloader/에 저장되고, 진행률은 오른쪽 위에 표시됩니다." },
+
+  "wFeatsTitle": { "message": "기능" },
+  "wFeat1T": { "message": "프로필 전체" },
+  "wFeat1D": { "message": "모든 게시물, 스크롤 없이" },
+  "wFeat2T": { "message": "저장된 컬렉션" },
+  "wFeat2D": { "message": "폴더 전체를 한 번에" },
+  "wFeat3T": { "message": "스토리" },
+  "wFeat3D": { "message": "전체 또는 한 개만" },
+  "wFeat4T": { "message": "개별 게시물 / 릴스" },
+  "wFeat4D": { "message": "모달과 전체 페이지 모두 지원" },
+  "wFeat5T": { "message": "여러 장 게시물" },
+  "wFeat5D": { "message": "한꺼번에, 최고 화질로" },
+  "wFeat6T": { "message": "동영상을 GIF로" },
+  "wFeat6D": { "message": "기기에서 변환, 크기 조절 가능" },
+  "wFeat7T": { "message": "불필요한 ZIP 없음" },
+  "wFeat7D": { "message": "한 개면 원본 그대로 저장" },
+  "wFeat8T": { "message": "스마트 패키징" },
+  "wFeat8D": { "message": "여러 개는 ZIP, 많으면 자동 분할" },
+  "wFeat9T": { "message": "정리된 파일 이름" },
+  "wFeat9D": { "message": "계정_날짜_시간_코드" },
+  "wFeat10T": { "message": "일시정지 / 재개 / 중지" },
+  "wFeat10D": { "message": "중지해도 받은 것은 저장" },
+  "wFeat11T": { "message": "다크 모드" },
+  "wFeat11D": { "message": "시스템 테마를 따름" },
+
+  "wPrivacy": { "message": "🔒 모든 처리가 브라우저 안에서 이루어집니다 — 서버도, 추적도 없습니다. Instagram에 로그인해야 하며, 이미 볼 수 있는 것(공개 계정 또는 팔로우 중인 계정)만 다운로드할 수 있습니다. 개인적인 용도로만 사용하고, 창작자의 권리와 Instagram 서비스 약관을 존중해 주세요." },
+  "wCta": { "message": "Instagram으로 이동" },
+  "wFoot": { "message": "무료 · 광고 없음 · 추적 없음 · 기기에서 실행" },
+
+  "pTagline": { "message": "Instagram 미디어 저장 — 모두 내 기기에서" },
+  "pTasks": { "message": "작업" },
+  "pClearAll": { "message": "모두 지우기 ✕" },
+  "pEmpty1": { "message": "아직 다운로드가 없습니다." },
+  "pEmpty2": { "message": "Instagram 프로필, 게시물, 스토리 또는 저장됨 페이지를 열고 ‘다운로드’를 누르세요." },
+  "pSettings": { "message": "설정" },
+  "pPackZip": { "message": "ZIP으로 압축" },
+  "pZipSplit": { "message": "ZIP 분할 (파일 수)" },
+  "pNoSplit": { "message": "분할 안 함" },
+  "pConcurrency": { "message": "동시 다운로드 수" },
+  "pGifWidth": { "message": "GIF 너비" },
+  "pGifFps": { "message": "GIF 프레임 레이트" },
+  "pGifSeconds": { "message": "GIF 최대 길이" },
+  "pFoot": { "message": "무료 · 추적 없음 · 기기에서 실행" },
+  "pPause": { "message": "일시정지" },
+  "pResume": { "message": "재개" },
+  "pStopSave": { "message": "중지하고 저장" },
+  "pFailed": {
+    "message": "$count$개 실패",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+
+  "cBtnDownload": { "message": "다운로드" },
+  "cBtnDownloadAll": { "message": "전체 다운로드" },
+  "cBtnSaved": { "message": "컬렉션 다운로드" },
+  "cPackZip": { "message": "ZIP 압축" },
+  "cTipPackZip": { "message": "선택: ZIP으로 묶어 저장 / 해제: 한 파일씩 개별 저장" },
+  "cLoading": { "message": "불러오는 중…" },
+  "cSending": { "message": "보내는 중…" },
+  "cStatusLoading": { "message": "불러오는 중" },
+  "cStatusPreparing": { "message": "준비 중" },
+  "cInfoReadingList": { "message": "게시물 목록을 읽는 중…" },
+  "cLoadingN": {
+    "message": "불러오는 중… $count$개",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadedN": {
+    "message": "$count$개 읽음…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cInfoSendingN": {
+    "message": "$count$개 보내는 중…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadFail": {
+    "message": "불러오지 못했습니다: $error$ (비공개 계정이거나 다시 로그인해야 할 수 있습니다)",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cNoPosts": { "message": "게시물을 찾지 못했습니다 (비공개 계정이거나 게시물이 없을 수 있습니다)" },
+  "cStartedUser": {
+    "message": "시작됨: @$user$ ($count$개). 진행률은 오른쪽 위에 표시됩니다",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cFail": {
+    "message": "실패: $error$",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cRateLimited": { "message": "Instagram이 이 세션의 요청을 일시적으로 제한하고 있습니다. 몇 분 후에 다시 시도하세요" },
+  "cBgFail": { "message": "백그라운드 작업을 시작하지 못했습니다" },
+  "cUnknownPost": { "message": "이 게시물을 식별할 수 없습니다" },
+  "cNoVideo": { "message": "이 게시물에는 동영상이 없습니다" },
+  "cGifStarted": { "message": "GIF 변환을 시작했습니다 — 진행률은 확장 프로그램 아이콘에 표시됩니다" },
+  "cNoVideoSrc": { "message": "동영상 소스를 찾지 못했습니다. 게시물 페이지를 열고 다시 시도하세요" },
+  "cTipGif": { "message": "GIF로 변환해 다운로드" },
+  "cTipDlPost": { "message": "이 게시물 다운로드" },
+  "cTipThisSlide": { "message": "현재 슬라이드 다운로드" },
+  "cTipWholeAlbum": { "message": "앨범 전체 다운로드" },
+  "cTipThisMedia": { "message": "이 미디어 다운로드" },
+  "cTipCarousel": { "message": "여러 장 전체 다운로드" },
+  "cTipThisReel": { "message": "이 릴스 다운로드" },
+  "cTipThisStory": { "message": "이 스토리 다운로드" },
+  "cTipAllStories": { "message": "모든 스토리 다운로드" },
+  "cCantFindPost": { "message": "이 게시물을 찾을 수 없습니다" },
+  "cCantFindCarousel": { "message": "여러 장 게시물의 소스를 찾을 수 없습니다" },
+  "cStarted": { "message": "다운로드를 시작했습니다. 진행률은 오른쪽 위에 표시됩니다" },
+  "cStartedPlain": { "message": "다운로드를 시작했습니다" },
+  "cStartedPost": { "message": "이 게시물의 다운로드를 시작했습니다" },
+  "cStartedSlide": { "message": "이 슬라이드의 다운로드를 시작했습니다" },
+  "cVideoSlideFallback": { "message": "이 슬라이드는 동영상이라 앨범 전체를 대신 다운로드합니다" },
+  "cNoMediaSrc": { "message": "이 미디어의 소스를 찾을 수 없습니다 (스트리밍일 수 있습니다)" },
+  "cSavedIdFail": { "message": "컬렉션 ID를 식별할 수 없습니다 — 저장됨 목록에서 폴더를 열고 다시 시도하세요" },
+  "cSavedTitle": {
+    "message": "저장됨 / $name$",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "cSavedLoadFail": {
+    "message": "컬렉션을 불러오지 못했습니다: $error$ (다시 로그인해야 할 수 있습니다)",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cSavedEmpty": { "message": "이 컬렉션에는 다운로드할 항목이 없습니다" },
+  "cSavedStarted": {
+    "message": "시작됨: 컬렉션 ‘$name$’ ($count$개). 진행률은 오른쪽 위에 표시됩니다",
+    "placeholders": { "name": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cNoUserId": { "message": "사용자 ID를 확인할 수 없습니다" },
+  "cStoryUnknown": { "message": "이 스토리를 식별할 수 없습니다" },
+  "cStoryStarted": { "message": "이 스토리의 다운로드를 시작했습니다" },
+  "cNoStories": { "message": "다운로드할 수 있는 스토리가 없습니다" },
+  "cStoriesStarted": {
+    "message": "시작됨: @$user$ 스토리 ($count$개)",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cStatusRunning": { "message": "다운로드 중" },
+  "cStatusPaused": { "message": "일시정지됨" },
+  "cStatusStopping": { "message": "중지하는 중" },
+  "cStatusDone": { "message": "완료" },
+  "cStatusStopped": { "message": "중지됨" },
+  "cInfoFiles": {
+    "message": "$done$/$total$ 파일 · $posts$개",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" }, "posts": { "content": "$3" } }
+  },
+  "cInfoFrames": {
+    "message": "$done$/$total$ 프레임 · GIF",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" } }
+  }
+}

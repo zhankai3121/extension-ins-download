@@ -1,0 +1,169 @@
+{
+  "appName": {
+    "message": "Downloader for Instagram — IG 影片、圖片、GIF 下載",
+    "description": "Extension name shown in Chrome and as the Web Store item title."
+  },
+  "appDesc": {
+    "message": "下載 Instagram 照片、影片、Reels 與限動，或把影片直接轉成 GIF。全程在本機執行。",
+    "description": "Short description shown under the name in Chrome and the Web Store."
+  },
+
+  "wTitle": { "message": "Downloader for Instagram 安裝完成" },
+  "wHeroH1": { "message": "Downloader for Instagram 安裝完成 🎉" },
+  "wHeroP": { "message": "個人檔案、珍藏、限動、單篇一鍵下載，免捲動，全程本機處理" },
+
+  "wEntriesTitle": { "message": "四個下載入口" },
+  "wEntry1T": { "message": "個人檔案頁" },
+  "wEntry1D": { "message": "：標題列的漸層「全部下載」鈕，抓該帳號全部貼文。" },
+  "wEntry2T": { "message": "珍藏收藏夾頁" },
+  "wEntry2D": { "message": "：右上「⋯」左邊的「下載整個珍藏」鈕，整夾一次抓。" },
+  "wEntry3T": { "message": "限動頁" },
+  "wEntry3D": { "message": "：限動標題列帳號名稱右邊的「下載」／「全部下載」。" },
+  "wEntry4T": { "message": "單篇貼文／Reels" },
+  "wEntry4D": { "message": "：貼文動作列分享鈕右邊的「下載」，彈窗或整頁開啟都支援。影片還會多一顆 GIF 鈕。" },
+  "wNoteFlow": { "message": "全部免手動捲動 — 直接呼叫 Instagram API 翻頁抓齊。完成後存到 下載/InstagramDownloader/，進度看畫面右上角彈窗。" },
+
+  "wFeatsTitle": { "message": "功能" },
+  "wFeat1T": { "message": "個人檔案整批" },
+  "wFeat1D": { "message": "全貼文直抓，免捲動" },
+  "wFeat2T": { "message": "珍藏收藏夾" },
+  "wFeat2D": { "message": "整個收藏夾一次打包" },
+  "wFeat3T": { "message": "限動 Stories" },
+  "wFeat3D": { "message": "全部或指定單則" },
+  "wFeat4T": { "message": "單篇／Reels" },
+  "wFeat4D": { "message": "彈窗、整頁兩種模式都行" },
+  "wFeat5T": { "message": "輪播多圖" },
+  "wFeat5D": { "message": "一次打包，取最高畫質" },
+  "wFeat6T": { "message": "影片轉 GIF" },
+  "wFeat6D": { "message": "本機編碼，尺寸可調" },
+  "wFeat7T": { "message": "單檔免壓縮" },
+  "wFeat7D": { "message": "單張直接存原始檔" },
+  "wFeat8T": { "message": "智慧打包" },
+  "wFeat8D": { "message": "多檔 ZIP，大量自動分卷" },
+  "wFeat9T": { "message": "有條理檔名" },
+  "wFeat9D": { "message": "帳號_日期_時間_代碼" },
+  "wFeat10T": { "message": "暫停／繼續／停止" },
+  "wFeat10D": { "message": "停止仍保存已抓部分" },
+  "wFeat11T": { "message": "深色模式" },
+  "wFeat11D": { "message": "跟隨系統主題" },
+
+  "wPrivacy": { "message": "🔒 全部在你的瀏覽器本機執行，無伺服器、無追蹤。需先登入 Instagram，且僅能下載你看得到的內容（公開帳號或你已追蹤者）。僅供個人使用，請尊重創作者權利與 Instagram 服務條款。" },
+  "wCta": { "message": "前往 Instagram" },
+  "wFoot": { "message": "免費 · 無廣告 · 無追蹤 · 本機運作" },
+
+  "pTagline": { "message": "下載 Instagram 媒體 — 全程本機" },
+  "pTasks": { "message": "任務" },
+  "pClearAll": { "message": "全部清除 ✕" },
+  "pEmpty1": { "message": "還沒有下載任務。" },
+  "pEmpty2": { "message": "開啟 Instagram 個人檔案、貼文、限動或珍藏頁面，按下「下載」即可開始。" },
+  "pSettings": { "message": "設定" },
+  "pPackZip": { "message": "壓縮打包（ZIP）" },
+  "pZipSplit": { "message": "ZIP 分卷（檔數）" },
+  "pNoSplit": { "message": "不分卷" },
+  "pConcurrency": { "message": "同時下載數" },
+  "pGifWidth": { "message": "GIF 寬度" },
+  "pGifFps": { "message": "GIF 影格率" },
+  "pGifSeconds": { "message": "GIF 最長秒數" },
+  "pFoot": { "message": "免費 · 無追蹤 · 本機運作" },
+  "pPause": { "message": "暫停" },
+  "pResume": { "message": "繼續" },
+  "pStopSave": { "message": "停止並保存" },
+  "pFailed": {
+    "message": "$count$ 個失敗",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+
+  "cBtnDownload": { "message": "下載" },
+  "cBtnDownloadAll": { "message": "全部下載" },
+  "cBtnSaved": { "message": "下載整個珍藏" },
+  "cPackZip": { "message": "壓縮成 ZIP" },
+  "cTipPackZip": { "message": "勾選：壓縮打包成 ZIP；取消勾選：一張張直接下載。" },
+  "cLoading": { "message": "讀取中…" },
+  "cSending": { "message": "送出中…" },
+  "cStatusLoading": { "message": "讀取中" },
+  "cStatusPreparing": { "message": "準備中" },
+  "cInfoReadingList": { "message": "讀取貼文清單…" },
+  "cLoadingN": {
+    "message": "讀取中… $count$ 篇",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadedN": {
+    "message": "已讀取 $count$ 篇…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cInfoSendingN": {
+    "message": "送出 $count$ 篇…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadFail": {
+    "message": "讀取失敗：$error$（可能私密帳號或需重新登入）",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cNoPosts": { "message": "沒抓到貼文（可能私密帳號或無貼文）" },
+  "cStartedUser": {
+    "message": "已開始：@$user$（$count$ 篇）。進度看右上角",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cFail": {
+    "message": "失敗：$error$",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cRateLimited": { "message": "Instagram 暫時限制了這個工作階段的請求，請等幾分鐘再試" },
+  "cBgFail": { "message": "背景啟動失敗" },
+  "cUnknownPost": { "message": "認不出此貼文" },
+  "cNoVideo": { "message": "這則沒有影片" },
+  "cGifStarted": { "message": "已開始轉 GIF，進度看擴充功能圖示" },
+  "cNoVideoSrc": { "message": "抓不到影片來源，請到貼文頁再試" },
+  "cTipGif": { "message": "轉成 GIF 下載" },
+  "cTipDlPost": { "message": "下載這則" },
+  "cTipThisSlide": { "message": "下載目前這張" },
+  "cTipWholeAlbum": { "message": "下載整本相簿" },
+  "cTipThisMedia": { "message": "下載這個媒體" },
+  "cTipCarousel": { "message": "下載整個輪播" },
+  "cTipThisReel": { "message": "下載這則 Reel" },
+  "cTipThisStory": { "message": "下載這則限動" },
+  "cTipAllStories": { "message": "下載全部限動" },
+  "cCantFindPost": { "message": "抓不到這則" },
+  "cCantFindCarousel": { "message": "抓不到輪播來源" },
+  "cStarted": { "message": "已開始下載，進度看右上角" },
+  "cStartedPlain": { "message": "已開始下載" },
+  "cStartedPost": { "message": "已開始下載這則" },
+  "cStartedSlide": { "message": "已開始下載這張" },
+  "cVideoSlideFallback": { "message": "此張為影片，已改抓整本相簿" },
+  "cNoMediaSrc": { "message": "抓不到這個媒體的來源（可能是串流影片）" },
+  "cSavedIdFail": { "message": "認不出珍藏集 ID，請從珍藏清單點進某個收藏夾再試" },
+  "cSavedTitle": {
+    "message": "珍藏 / $name$",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "cSavedLoadFail": {
+    "message": "讀取珍藏失敗：$error$（可能需要重新登入）",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cSavedEmpty": { "message": "這個珍藏沒有可下載的貼文" },
+  "cSavedStarted": {
+    "message": "已開始：珍藏「$name$」（$count$ 篇）。進度看右上角",
+    "placeholders": { "name": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cNoUserId": { "message": "找不到 user id" },
+  "cStoryUnknown": { "message": "認不出這則限動" },
+  "cStoryStarted": { "message": "已開始下載這則限動" },
+  "cNoStories": { "message": "目前沒有限動可下載" },
+  "cStoriesStarted": {
+    "message": "已開始：@$user$ 限動（$count$ 則）",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cStatusRunning": { "message": "下載中" },
+  "cStatusPaused": { "message": "已暫停" },
+  "cStatusStopping": { "message": "停止中" },
+  "cStatusDone": { "message": "完成" },
+  "cStatusStopped": { "message": "已停止" },
+  "cInfoFiles": {
+    "message": "$done$/$total$ 檔 · $posts$ 篇",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" }, "posts": { "content": "$3" } }
+  },
+  "cInfoFrames": {
+    "message": "$done$/$total$ 幀 · GIF",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" } }
+  }
+}

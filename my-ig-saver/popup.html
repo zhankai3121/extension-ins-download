@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Downloader for Instagram</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #fafafa; --card: #fff; --text: #262626; --sub: #8e8e8e;
+    --border: #dbdbdb; --line: #efefef; --hover: #f0f0f0;
+    --g1: #833AB4; --g2: #FD1D1D; --g3: #F77737;
+    --run-bg:#e8f5e9; --run-fg:#2e7d32; --done-bg:#e3f2fd; --done-fg:#1565c0;
+    --stop-bg:#fce4ec; --stop-fg:#c62828;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#121212; --card:#1c1c1e; --text:#f5f5f5; --sub:#a8a8a8;
+      --border:#363636; --line:#2a2a2a; --hover:#2a2a2a;
+      --run-bg:#1b3726; --run-fg:#66bb6a; --done-bg:#152a3e; --done-fg:#64b5f6;
+      --stop-bg:#3e1520; --stop-fg:#ef9a9a;
+    }
+  }
+  body { width: 360px; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif;
+         background: var(--bg); color: var(--text); }
+  .header { background: linear-gradient(135deg,var(--g1),var(--g2),var(--g3));
+            color:#fff; padding:18px 16px; text-align:center; }
+  .header h1 { font-size:18px; font-weight:700; }
+  .header p { font-size:12px; opacity:.85; margin-top:3px; }
+  .content { padding:12px; }
+  .empty { text-align:center; padding:32px 16px; color:var(--sub); font-size:14px; line-height:1.5; }
+  .sec-head { display:flex; justify-content:space-between; align-items:center; padding:2px 2px 10px; }
+  .sec-title { font-size:12px; color:var(--sub); font-weight:600; text-transform:uppercase; letter-spacing:.5px; }
+  .clear { font-size:12px; color:var(--stop-fg); cursor:pointer; padding:2px 6px; border-radius:6px; }
+  .clear:hover { background:var(--stop-bg); }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:14px; margin-bottom:8px; }
+  .card-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
+  .user { font-weight:600; font-size:14px; }
+  .status { font-size:11px; padding:3px 10px; border-radius:12px; font-weight:600; text-transform:uppercase; }
+  .s-running{ background:var(--run-bg); color:var(--run-fg); }
+  .s-done{ background:var(--done-bg); color:var(--done-fg); }
+  .s-stopped{ background:var(--stop-bg); color:var(--stop-fg); }
+  .bar { height:6px; background:var(--line); border-radius:3px; overflow:hidden; margin-bottom:8px; }
+  .fill { height:100%; background:linear-gradient(90deg,var(--g1),var(--g2)); border-radius:3px; transition:width .3s; }
+  .info { font-size:12px; color:var(--sub); }
+  .acts { display:flex; gap:8px; margin-top:10px; }
+  .acts button { flex:1; padding:7px; border:1px solid var(--border); border-radius:8px;
+                 background:var(--card); color:var(--text); font-size:12px; font-weight:500; cursor:pointer; }
+  .acts button:hover { background:var(--hover); }
+  .acts button.stop { color:var(--stop-fg); }
+  .s-paused{ background:#fff3e0; color:#e65100; }
+  @media (prefers-color-scheme: dark){ .s-paused{ background:#3e2a10; color:#ffb74d; } }
+  .settings { margin-top:12px; padding-top:12px; border-top:1px solid var(--border); }
+  .settings h3 { font-size:12px; color:var(--sub); margin-bottom:10px; text-transform:uppercase; letter-spacing:.5px; }
+  .row { display:flex; justify-content:space-between; align-items:center; padding:6px 0; }
+  .row label { font-size:13px; font-weight:500; }
+  .row select { padding:5px 10px; border:1px solid var(--border); border-radius:8px; font-size:13px;
+                background:var(--card); color:var(--text); cursor:pointer; }
+  .row input[type="checkbox"] { width:16px; height:16px; accent-color:var(--g1); cursor:pointer; }
+  .row.disabled { opacity:.45; }
+  .row.disabled select { cursor:not-allowed; }
+  .footer { text-align:center; padding:10px; font-size:11px; color:var(--sub); border-top:1px solid var(--line); }
+</style>
+</head>
+<body>
+  <!-- Static text is the `en` copy, matching manifest default_locale. popup.js
+       swaps every [data-i18n] node to the browser's locale on load. -->
+  <div class="header">
+    <h1>Downloader for Instagram</h1>
+    <p data-i18n="pTagline">Save Instagram media — 100% local</p>
+  </div>
+  <div class="content">
+    <div class="sec-head" id="sec-head" hidden>
+      <span class="sec-title" data-i18n="pTasks">Tasks</span>
+      <span class="clear" id="clear" data-i18n="pClearAll">Clear all ✕</span>
+    </div>
+    <div id="tasks"></div>
+    <div class="empty" id="empty">
+      <span data-i18n="pEmpty1">No downloads yet.</span><br>
+      <span data-i18n="pEmpty2">Open an Instagram profile, post, Story or saved collection and click Download.</span>
+    </div>
+
+    <div class="settings">
+      <h3 data-i18n="pSettings">Settings</h3>
+      <div class="row" id="packZipRow">
+        <label for="packZip" data-i18n="pPackZip">Pack into ZIP</label>
+        <input type="checkbox" id="packZip" checked>
+      </div>
+      <div class="row" id="zipChunkRow">
+        <label for="zipChunk" data-i18n="pZipSplit">ZIP split (files)</label>
+        <select id="zipChunk">
+          <option value="200">200</option>
+          <option value="500">500</option>
+          <option value="1000" selected>1000</option>
+          <option value="2000">2000</option>
+          <option value="0" data-i18n="pNoSplit">No split</option>
+        </select>
+      </div>
+      <div class="row">
+        <label data-i18n="pConcurrency">Concurrency</label>
+        <select id="concurrency">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3" selected>3</option>
+          <option value="5">5</option>
+        </select>
+      </div>
+      <div class="row">
+        <label data-i18n="pGifWidth">GIF width</label>
+        <select id="gifWidth">
+          <option value="240">240 px</option>
+          <option value="320">320 px</option>
+          <option value="480" selected>480 px</option>
+          <option value="640">640 px</option>
+        </select>
+      </div>
+      <div class="row">
+        <label data-i18n="pGifFps">GIF frame rate</label>
+        <select id="gifFps">
+          <option value="5">5 fps</option>
+          <option value="8">8 fps</option>
+          <option value="10" selected>10 fps</option>
+          <option value="15">15 fps</option>
+        </select>
+      </div>
+      <div class="row">
+        <label data-i18n="pGifSeconds">GIF max length</label>
+        <select id="gifSeconds">
+          <option value="3">3 s</option>
+          <option value="5">5 s</option>
+          <option value="10" selected>10 s</option>
+          <option value="20">20 s</option>
+        </select>
+      </div>
+    </div>
+  </div>
+  <div class="footer" data-i18n="pFoot">Free · No tracking · Runs locally</div>
+  <script src="popup.js"></script>
+</body>
+</html>

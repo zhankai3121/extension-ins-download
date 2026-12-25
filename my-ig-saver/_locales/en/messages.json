@@ -1,0 +1,169 @@
+{
+  "appName": {
+    "message": "Downloader for Instagram — IG Video, Picture & GIF Saver",
+    "description": "Extension name shown in Chrome and as the Web Store item title."
+  },
+  "appDesc": {
+    "message": "Save Instagram photos, videos and reels as a ZIP, or turn any video into a GIF. Runs 100% locally.",
+    "description": "Short description shown under the name in Chrome and the Web Store."
+  },
+
+  "wTitle": { "message": "Downloader for Instagram is installed" },
+  "wHeroH1": { "message": "Downloader for Instagram is installed 🎉" },
+  "wHeroP": { "message": "Profiles, saved collections, Stories and single posts in one click — no scrolling, everything stays on your machine" },
+
+  "wEntriesTitle": { "message": "Four ways to download" },
+  "wEntry1T": { "message": "Profile page" },
+  "wEntry1D": { "message": ": the gradient \"Download all\" button in the header grabs every post from that account." },
+  "wEntry2T": { "message": "Saved collection page" },
+  "wEntry2D": { "message": ": the \"Download collection\" button left of the \"…\" menu grabs the whole folder." },
+  "wEntry3T": { "message": "Stories" },
+  "wEntry3D": { "message": ": \"Download\" and \"Download all\" sit in the story header, right of the account name." },
+  "wEntry4T": { "message": "Single post / Reels" },
+  "wEntry4D": { "message": ": \"Download\" in the action bar, right of Share — in the modal or on the full page. Videos also get a GIF button." },
+  "wNoteFlow": { "message": "No manual scrolling — it pages through Instagram's API to collect everything. Files land in Downloads/InstagramDownloader/, and progress shows in the top-right corner." },
+
+  "wFeatsTitle": { "message": "Features" },
+  "wFeat1T": { "message": "Whole profile" },
+  "wFeat1D": { "message": "Every post, no scrolling" },
+  "wFeat2T": { "message": "Saved collections" },
+  "wFeat2D": { "message": "A whole folder in one go" },
+  "wFeat3T": { "message": "Stories" },
+  "wFeat3D": { "message": "All of them, or just one" },
+  "wFeat4T": { "message": "Single post / Reels" },
+  "wFeat4D": { "message": "Modal and full page both work" },
+  "wFeat5T": { "message": "Carousel albums" },
+  "wFeat5D": { "message": "Packed together, best quality" },
+  "wFeat6T": { "message": "Video to GIF" },
+  "wFeat6D": { "message": "Encoded locally, size configurable" },
+  "wFeat7T": { "message": "No pointless ZIP" },
+  "wFeat7D": { "message": "A single file saves as-is" },
+  "wFeat8T": { "message": "Smart packaging" },
+  "wFeat8D": { "message": "ZIP for many, auto-split when huge" },
+  "wFeat9T": { "message": "Tidy filenames" },
+  "wFeat9D": { "message": "account_date_time_code" },
+  "wFeat10T": { "message": "Pause / resume / stop" },
+  "wFeat10D": { "message": "Stopping still saves what it got" },
+  "wFeat11T": { "message": "Dark mode" },
+  "wFeat11D": { "message": "Follows your system theme" },
+
+  "wPrivacy": { "message": "🔒 Everything runs locally in your browser — no server, no tracking. You must be logged into Instagram, and you can only download what you can already see (public accounts, or people you follow). For personal use only; please respect creators' rights and Instagram's Terms of Service." },
+  "wCta": { "message": "Go to Instagram" },
+  "wFoot": { "message": "Free · No ads · No tracking · Runs locally" },
+
+  "pTagline": { "message": "Save Instagram media — 100% local" },
+  "pTasks": { "message": "Tasks" },
+  "pClearAll": { "message": "Clear all ✕" },
+  "pEmpty1": { "message": "No downloads yet." },
+  "pEmpty2": { "message": "Open an Instagram profile, post, Story or saved collection and click Download." },
+  "pSettings": { "message": "Settings" },
+  "pPackZip": { "message": "Pack into ZIP" },
+  "pZipSplit": { "message": "ZIP split (files)" },
+  "pNoSplit": { "message": "No split" },
+  "pConcurrency": { "message": "Concurrency" },
+  "pGifWidth": { "message": "GIF width" },
+  "pGifFps": { "message": "GIF frame rate" },
+  "pGifSeconds": { "message": "GIF max length" },
+  "pFoot": { "message": "Free · No tracking · Runs locally" },
+  "pPause": { "message": "Pause" },
+  "pResume": { "message": "Resume" },
+  "pStopSave": { "message": "Stop & save" },
+  "pFailed": {
+    "message": "$count$ failed",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+
+  "cBtnDownload": { "message": "Download" },
+  "cBtnDownloadAll": { "message": "Download all" },
+  "cBtnSaved": { "message": "Download collection" },
+  "cPackZip": { "message": "Pack as ZIP" },
+  "cTipPackZip": { "message": "Checked: pack into ZIP. Unchecked: save files one by one." },
+  "cLoading": { "message": "Loading…" },
+  "cSending": { "message": "Sending…" },
+  "cStatusLoading": { "message": "Loading" },
+  "cStatusPreparing": { "message": "Preparing" },
+  "cInfoReadingList": { "message": "Reading the post list…" },
+  "cLoadingN": {
+    "message": "Loading… $count$ posts",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadedN": {
+    "message": "$count$ posts read…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cInfoSendingN": {
+    "message": "Sending $count$ posts…",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "cLoadFail": {
+    "message": "Could not load: $error$ (the account may be private, or you may need to log in again)",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cNoPosts": { "message": "No posts found (the account may be private, or have no posts)" },
+  "cStartedUser": {
+    "message": "Started: @$user$ ($count$ posts). Progress is shown top right.",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cFail": {
+    "message": "Failed: $error$",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cRateLimited": { "message": "Instagram is rate-limiting this session. Wait a few minutes and try again." },
+  "cBgFail": { "message": "the background job could not be started" },
+  "cUnknownPost": { "message": "could not identify this post" },
+  "cNoVideo": { "message": "this post has no video" },
+  "cGifStarted": { "message": "GIF started — progress is on the extension icon" },
+  "cNoVideoSrc": { "message": "could not find the video source; open the post page and try again" },
+  "cTipGif": { "message": "Convert to GIF and download" },
+  "cTipDlPost": { "message": "Download this post" },
+  "cTipThisSlide": { "message": "Download the current slide" },
+  "cTipWholeAlbum": { "message": "Download the whole album" },
+  "cTipThisMedia": { "message": "Download this media" },
+  "cTipCarousel": { "message": "Download the whole carousel" },
+  "cTipThisReel": { "message": "Download this Reel" },
+  "cTipThisStory": { "message": "Download this story" },
+  "cTipAllStories": { "message": "Download all Stories" },
+  "cCantFindPost": { "message": "could not find this post" },
+  "cCantFindCarousel": { "message": "could not find the carousel source" },
+  "cStarted": { "message": "Download started — progress is shown top right." },
+  "cStartedPlain": { "message": "Download started" },
+  "cStartedPost": { "message": "Download started for this post" },
+  "cStartedSlide": { "message": "Download started for this slide" },
+  "cVideoSlideFallback": { "message": "That slide is a video — downloading the whole album instead" },
+  "cNoMediaSrc": { "message": "could not find this media's source (it may be a stream)" },
+  "cSavedIdFail": { "message": "could not identify the collection ID — open a folder from the Saved list and try again" },
+  "cSavedTitle": {
+    "message": "Saved / $name$",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "cSavedLoadFail": {
+    "message": "Could not load the collection: $error$ (you may need to log in again)",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "cSavedEmpty": { "message": "This collection has nothing to download" },
+  "cSavedStarted": {
+    "message": "Started: collection \"$name$\" ($count$ posts). Progress is shown top right.",
+    "placeholders": { "name": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cNoUserId": { "message": "could not resolve the user id" },
+  "cStoryUnknown": { "message": "could not identify this story" },
+  "cStoryStarted": { "message": "Download started for this story" },
+  "cNoStories": { "message": "No stories available to download" },
+  "cStoriesStarted": {
+    "message": "Started: @$user$ Stories ($count$ items)",
+    "placeholders": { "user": { "content": "$1" }, "count": { "content": "$2" } }
+  },
+  "cStatusRunning": { "message": "Downloading" },
+  "cStatusPaused": { "message": "Paused" },
+  "cStatusStopping": { "message": "Stopping" },
+  "cStatusDone": { "message": "Done" },
+  "cStatusStopped": { "message": "Stopped" },
+  "cInfoFiles": {
+    "message": "$done$/$total$ files · $posts$ posts",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" }, "posts": { "content": "$3" } }
+  },
+  "cInfoFrames": {
+    "message": "$done$/$total$ frames · GIF",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" } }
+  }
+}
